@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Clarity Lens",
+  "version": "1.0.0",
+  "description": "Select text to analyze and simplify content",
+  "permissions": ["storage", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["apis.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+
+}

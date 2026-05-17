@@ -1,0 +1,100 @@
+body {
+  width: 320px;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #667eea;
+  color: white;
+}
+
+.container {
+  padding: 15px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.tagline {
+  margin: 5px 0 0 0;
+  opacity: 0.9;
+  font-size: 13px;
+}
+
+.features {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.features h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.feature {
+  background: rgba(255,255,255,0.15);
+  padding: 8px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.settings {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.settings h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+.settings label {
+  display: block;
+  margin: 8px 0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.settings select {
+  margin-left: 5px;
+  padding: 3px;
+  border-radius: 4px;
+  border: none;
+}
+
+.footer {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  background: white;
+  color: #667eea;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
